@@ -34,7 +34,7 @@ const Dashboard = () => {
         try {
             await axios.post('http://localhost:5000/api/tasks', 
                 { title: title }, 
-                { headers: { Authorization: `Bearer ${token}` } }
+                { headers: { Authorization: `Bearer ${token}`c } }
             );
             alert("Task Save Ho Gaya!");
             setTitle('');
